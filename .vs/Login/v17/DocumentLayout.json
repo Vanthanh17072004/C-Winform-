@@ -1,0 +1,561 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\thanh\\source\\repos\\Login\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Sanpham||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|c:\\users\\thanh\\source\\repos\\login\\login\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\doanhthu4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\doanhthu4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\homeadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\homeadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\doanhthu3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\doanhthu3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\homenv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\homenv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\homenv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\homenv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\homeadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\homeadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\doanhthu2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\doanhthu2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\nhacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\nhacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\text.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\text.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\vanchuyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\vanchuyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\vanchuyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\vanchuyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\nhacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\nhacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\doanhthu4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\doanhthu4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|C:\\Users\\thanh\\source\\repos\\Login\\login\\text.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|solutionrelative:login\\text.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37DD16-7E17-40CA-B201-B4520A69530C}|Login\\Sanpham.csproj|c:\\users\\thanh\\source\\repos\\login\\login\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|984ae51a-4b21-44e7-822c-dd5e046893ef"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Nhanvien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Nhanvien.cs",
+              "RelativeDocumentMoniker": "Login\\Nhanvien.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Nhanvien.cs [Design]*",
+              "RelativeToolTip": "Login\\Nhanvien.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T15:11:06.665Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Sanpham",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Sanpham.csproj",
+              "RelativeDocumentMoniker": "Login\\Sanpham.csproj",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Sanpham.csproj",
+              "RelativeToolTip": "Login\\Sanpham.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-01T14:10:50.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Login\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Form1.Designer.cs",
+              "RelativeToolTip": "Login\\Form1.Designer.cs",
+              "ViewState": "AQIAAJYAAAAAAAAAAAASwKgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:50:16.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Homenv.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Homenv.cs",
+              "RelativeDocumentMoniker": "Login\\Homenv.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Homenv.cs",
+              "RelativeToolTip": "Login\\Homenv.cs",
+              "ViewState": "AQIAAGQAAAAAAAAAAIAzwHYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:27:35.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Homeadmin.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Homeadmin.cs",
+              "RelativeDocumentMoniker": "Login\\Homeadmin.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Homeadmin.cs",
+              "RelativeToolTip": "Login\\Homeadmin.cs",
+              "ViewState": "AQIAAFoAAAAAAAAAAAASwGwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:27:07.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Doanhthu3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Doanhthu3.cs",
+              "RelativeDocumentMoniker": "Login\\Doanhthu3.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Doanhthu3.cs [Design]",
+              "RelativeToolTip": "Login\\Doanhthu3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:22:37.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Doanhthu2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Doanhthu2.cs",
+              "RelativeDocumentMoniker": "Login\\Doanhthu2.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Doanhthu2.cs [Design]",
+              "RelativeToolTip": "Login\\Doanhthu2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:22:24.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Doanhthu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Doanhthu.cs",
+              "RelativeDocumentMoniker": "Login\\Doanhthu.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Doanhthu.cs [Design]",
+              "RelativeToolTip": "Login\\Doanhthu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T15:20:54.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Hoadon.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Hoadon.cs",
+              "RelativeDocumentMoniker": "Login\\Hoadon.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Hoadon.cs",
+              "RelativeToolTip": "Login\\Hoadon.cs",
+              "ViewState": "AQIAAEQAAAAAAAAAAAAgwF8AAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T07:42:20.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Homeadmin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Homeadmin.cs",
+              "RelativeDocumentMoniker": "Login\\Homeadmin.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Homeadmin.cs [Design]",
+              "RelativeToolTip": "Login\\Homeadmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T05:25:23.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Hoadon.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Hoadon.cs",
+              "RelativeDocumentMoniker": "Login\\Hoadon.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Hoadon.cs [Design]",
+              "RelativeToolTip": "Login\\Hoadon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T05:25:23.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\packages.config",
+              "RelativeDocumentMoniker": "Login\\packages.config",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\packages.config",
+              "RelativeToolTip": "Login\\packages.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-25T04:40:43.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Doanhthu4.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Doanhthu4.cs",
+              "RelativeDocumentMoniker": "Login\\Doanhthu4.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Doanhthu4.cs",
+              "RelativeToolTip": "Login\\Doanhthu4.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAkwBUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T17:35:58.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Doanhthu4.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Doanhthu4.cs",
+              "RelativeDocumentMoniker": "Login\\Doanhthu4.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Doanhthu4.cs [Design]",
+              "RelativeToolTip": "Login\\Doanhthu4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T17:35:56.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Taikhoan.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Taikhoan.cs",
+              "RelativeDocumentMoniker": "Login\\Taikhoan.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Taikhoan.cs",
+              "RelativeToolTip": "Login\\Taikhoan.cs",
+              "ViewState": "AQIAAJ8BAAAAAAAAAADgv7YBAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T16:52:42.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Taikhoan.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Taikhoan.cs",
+              "RelativeDocumentMoniker": "Login\\Taikhoan.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Taikhoan.cs [Design]",
+              "RelativeToolTip": "Login\\Taikhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T16:46:16.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Vanchuyen.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Vanchuyen.cs",
+              "RelativeDocumentMoniker": "Login\\Vanchuyen.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Vanchuyen.cs",
+              "RelativeToolTip": "Login\\Vanchuyen.cs",
+              "ViewState": "AQIAAGsBAAAAAAAAAAAkwH8BAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T16:33:39.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Vanchuyen.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Vanchuyen.cs",
+              "RelativeDocumentMoniker": "Login\\Vanchuyen.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Vanchuyen.cs [Design]",
+              "RelativeToolTip": "Login\\Vanchuyen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T16:33:38.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Khachhang.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Khachhang.cs",
+              "RelativeDocumentMoniker": "Login\\Khachhang.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Khachhang.cs",
+              "RelativeToolTip": "Login\\Khachhang.cs",
+              "ViewState": "AQIAAIQAAAAAAAAAAAAkwJcAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T16:27:33.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Khachhang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Khachhang.cs",
+              "RelativeDocumentMoniker": "Login\\Khachhang.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Khachhang.cs [Design]",
+              "RelativeToolTip": "Login\\Khachhang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T16:27:30.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "text.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\text.cs",
+              "RelativeDocumentMoniker": "Login\\text.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\text.cs",
+              "RelativeToolTip": "Login\\text.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAIwBUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T16:23:37.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "text.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\text.cs",
+              "RelativeDocumentMoniker": "Login\\text.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\text.cs [Design]",
+              "RelativeToolTip": "Login\\text.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T16:22:10.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Form1.cs",
+              "RelativeDocumentMoniker": "Login\\Form1.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Form1.cs",
+              "RelativeToolTip": "Login\\Form1.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAADgAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T16:15:58.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Form1.cs",
+              "RelativeDocumentMoniker": "Login\\Form1.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Form1.cs [Design]",
+              "RelativeToolTip": "Login\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T16:15:54.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Nhacc.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Nhacc.cs",
+              "RelativeDocumentMoniker": "Login\\Nhacc.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Nhacc.cs",
+              "RelativeToolTip": "Login\\Nhacc.cs",
+              "ViewState": "AQIAAHABAAAAAAAAAAAuwBUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T15:37:57.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Nhacc.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Nhacc.cs",
+              "RelativeDocumentMoniker": "Login\\Nhacc.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Nhacc.cs [Design]",
+              "RelativeToolTip": "Login\\Nhacc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T15:37:55.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Sanpham.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Sanpham.cs",
+              "RelativeDocumentMoniker": "Login\\Sanpham.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Sanpham.cs",
+              "RelativeToolTip": "Login\\Sanpham.cs",
+              "ViewState": "AQIAAIMAAAAAAAAAAAAtwGwAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T15:37:05.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Sanpham.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Sanpham.cs",
+              "RelativeDocumentMoniker": "Login\\Sanpham.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Sanpham.cs [Design]",
+              "RelativeToolTip": "Login\\Sanpham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T15:37:02.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Homenv.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Homenv.cs",
+              "RelativeDocumentMoniker": "Login\\Homenv.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Homenv.cs [Design]",
+              "RelativeToolTip": "Login\\Homenv.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T15:29:35.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Program.cs",
+              "RelativeDocumentMoniker": "Login\\Program.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Program.cs",
+              "RelativeToolTip": "Login\\Program.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABIAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T15:11:19.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Nhanvien.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Nhanvien.cs",
+              "RelativeDocumentMoniker": "Login\\Nhanvien.cs",
+              "ToolTip": "C:\\Users\\thanh\\source\\repos\\Login\\Login\\Nhanvien.cs*",
+              "RelativeToolTip": "Login\\Nhanvien.cs*",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAAwGwAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T15:11:10.226Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 60,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
